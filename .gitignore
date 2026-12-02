@@ -1,0 +1,7 @@
+private/
+preview.html
+.env*
+__pycache__/
+*.png
+*.jpg
+screenshots/

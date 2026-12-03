@@ -1,14 +1,16 @@
 # Stocks Simplified
+Run python3 build.py and open preview.html. The initial universe is AAPL, AMZN, KO, MSFT and RDDT. Dashboard watch lists and research notes live in the browser. build.py embeds the reusable models.js, app.js and issuer snapshots in a single offline page.
 
-Run `python3 build.py` and open preview.html in a browser. No packages or server are required. The offline preview embeds actual AAPL, MSFT and RDDT annual SEC facts. Search the covered universe by name or symbol and select a ticker. The profitability filter uses latest reported annual net income. Hover over a value for its filing date. Comparative amounts use the most recent selected filing for each fiscal period. Some issuers use custom tags outside this mapping.
+## Nightly connections
+1. In the Stocks Vercel project set SEC_USER_AGENT to your project name and contact email. EDGAR requires no key. Each build fetches one company-facts response per covered issuer. The build date and fiscal period are displayed separately.
+2. For end-of-day prices only, configure ALPHAVANTAGE_API_KEY as a server-side Vercel environment variable after confirming display rights. The key is never embedded. The consumer price adapter requests one compact unadjusted daily series per issuer per build. A private personal entitlement is insufficient for a public app. Without a key, financial analysis still runs and a comparison price can be entered manually for reverse DCF.
+3. After merging, create a Vercel deploy hook for main, and put its URL in the GitHub Actions secret STOCKS_VERCEL_DEPLOY_HOOK. The scheduled job triggers a build at 09:27 UTC daily. Use workflow_dispatch to test once. Check the resulting Vercel deployment status. A successful hook call means the build was queued. A failed fetch aborts the build, leaving the previous successful deployment serving its dated snapshot. Before configuration the committed SEC snapshots work offline.
+4. Verify AMZN valuation, KO payout coverage, RDDT short history and a missing price. The interactive DCF assumes CFO less capex is an equity cash-flow proxy. It discounts annual flows plus an exit multiple, per diluted weighted-average share. Reverse DCF solves for growth matching the supplied price. Phase thresholds are independent and disclosed in the UI.
 
-To refresh fundamentals, set SEC_USER_AGENT to your name and contact email, run `python3 refresh.py`, then rebuild. To load compact daily unadjusted closing prices for private testing, set ALPHAVANTAGE_API_KEY in your environment, run `python3 prices.py`, then rebuild. Failed requests retain previously downloaded files. Prices and the generated preview are excluded from Git.
+## Costs and limitations
+SEC financial facts update when filings arrive. Use nightly bulk files when expanding beyond this small universe. Free Alpha Vantage has a standard 25-call daily allowance: five issuers consume five calls per build, including preview builds when enabled. Scope the price key to production to avoid wasting quota. Do not run a ticker-by-ticker nightly scan across thousands of stocks. A licensed bulk EOD provider with corporate actions and permitted display is the next purchase only if coverage demands it.
+https://www.sec.gov/search-filings/edgar-application-programming-interfaces
+https://www.alphavantage.co/support/
+https://www.alphavantage.co/terms_of_service/
 
-## Data coverage
-SEC company facts are free without a key, update as filings arrive, and have nightly bulk downloads. XBRL history depends on issuer and tag. Net income and EPS are reported earnings, and filings do not supply consensus forecasts or daily market prices. Reported dividend amounts and split disclosures are insufficient to reconstruct a complete ex-date or split-adjusted history. Annual statement extracts here are limited to five lines and three US issuers.
-
-Alpha Vantage's standard free quota is 25 requests/day. Compact daily OHLC covers the latest 100 trading days per symbol when entitled. That can serve occasional individual pages. A daily all-market scan requires bulk coverage or a higher-volume feed. Realtime or 15-minute delayed US prices require premium entitlements. The default license covers private non-commercial use. Obtain written commercial display terms before incorporating prices, corporate actions, or analyst estimates into a shared app. Dividend, split and estimates endpoints exist; their history, completeness, entitlements and commercial pricing were not verified for this project.
-
-Sources: https://www.sec.gov/search-filings/edgar-application-programming-interfaces · https://www.alphavantage.co/documentation/ · https://www.alphavantage.co/support/ · https://www.alphavantage.co/terms_of_service/
-
-The reference URL failed before the sign-in form loaded. Its routes, controls, sources, formulas and Pro coverage remain unverified.
+The reference audit inventory and data-source findings are in audit/. Raw screenshots stay private. Detailed global statements, adjusted benchmark returns, forward consensus, event calendars, normalized dividend streaks and sector-adjusted safety scores need broader inputs and additional implementation. Qualitative research uses local notes. There is no AI provider, live quote service or database requirement.

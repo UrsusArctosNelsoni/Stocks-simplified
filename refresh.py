@@ -5,10 +5,15 @@ import os
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-issuers = {"AAPL": 320193, "MSFT": 789019, "RDDT": 1713445}
+issuers = {"AAPL": 320193, "MSFT": 789019, "RDDT": 1713445, "AMZN": 1018724, "KO": 21344}
 metrics = {
-    "Revenue": ["RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet"],
+    "Revenue": ["RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet", "Revenues"],
     "Net income": ["NetIncomeLoss"],
+    "Operating income": ["OperatingIncomeLoss"],
+    "Capital expenditures": ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"],
+    "Dividends paid": ["PaymentsOfDividendsCommonStock", "PaymentsOfDividends"],
+    "Diluted shares": ["WeightedAverageNumberOfDilutedSharesOutstanding"],
+    "Buybacks": ["PaymentsForRepurchaseOfCommonStock"],
     "Assets": ["Assets"],
     "Liabilities": ["Liabilities"],
     "Operating cash flow": ["NetCashProvidedByUsedInOperatingActivities"],
@@ -16,7 +21,7 @@ metrics = {
 def annual(facts, tags):
     years = {}
     for tag in tags:
-        for row in facts.get(tag, {}).get("units", {}).get("USD", []):
+        for row in facts.get(tag, {}).get("units", {}).get("shares" if tag == "WeightedAverageNumberOfDilutedSharesOutstanding" else "USD", []):
             if row["form"] != "10-K":
                 continue
             if "start" in row:

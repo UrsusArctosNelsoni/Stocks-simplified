@@ -1,0 +1,16 @@
+name: Refresh nightly research
+on:
+  schedule:
+    - cron: '27 9 * * *'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger the Vercel build
+        env:
+          DEPLOY_HOOK: ${{ secrets.STOCKS_VERCEL_DEPLOY_HOOK }}
+        run: |
+          test -n "$DEPLOY_HOOK" || { echo 'Configure STOCKS_VERCEL_DEPLOY_HOOK first'; exit 1; }
+          curl --fail --silent --show-error --retry 2 --request POST "$DEPLOY_HOOK" --output /dev/null

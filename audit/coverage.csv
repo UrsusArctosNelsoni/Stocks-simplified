@@ -1,0 +1,199 @@
+Capture,Navigation or control,Observed URL
+001,Dashboard · Pro Pass,https://app.stocksimplifier.com/dashboard
+002,Simplify,https://app.stocksimplifier.com/simplify
+003,Phase,https://app.stocksimplifier.com/phase
+004,Dividend Score,https://app.stocksimplifier.com/dividends
+005,Discover,https://app.stocksimplifier.com/discover
+006,Discover · Company filters,https://app.stocksimplifier.com/discover
+007,Discover · Financials filters,https://app.stocksimplifier.com/discover
+008,Discover · Business filters,https://app.stocksimplifier.com/discover
+009,Discover · Moat filters,https://app.stocksimplifier.com/discover
+010,Discover · Growth filters,https://app.stocksimplifier.com/discover
+011,Discover · Management filters,https://app.stocksimplifier.com/discover
+012,Discover · Risk filters,https://app.stocksimplifier.com/discover
+013,Discover · Valuation filters,https://app.stocksimplifier.com/discover
+014,Discover · All filters,https://app.stocksimplifier.com/discover
+015,Discover · Simplified filters,https://app.stocksimplifier.com/discover
+016,Discover · Quality columns,https://app.stocksimplifier.com/discover
+017,Discover · Growth columns,https://app.stocksimplifier.com/discover
+018,Discover · Income columns,https://app.stocksimplifier.com/discover
+019,Discover · Valuation columns,https://app.stocksimplifier.com/discover
+020,Discover · Overview columns,https://app.stocksimplifier.com/discover
+021,Discover · sorted market cap,https://app.stocksimplifier.com/discover
+022,Simplify,https://app.stocksimplifier.com/simplify
+023,Simplify · Amazon,https://app.stocksimplifier.com/simplify
+024,AMZN · Overview · Summary,https://app.stocksimplifier.com/NASDAQ/AMZN
+025,AMZN · Overview · 1D,https://app.stocksimplifier.com/NASDAQ/AMZN
+026,AMZN · Overview · 5D,https://app.stocksimplifier.com/NASDAQ/AMZN
+027,AMZN · Overview · 1M,https://app.stocksimplifier.com/NASDAQ/AMZN
+028,AMZN · Overview · 3M,https://app.stocksimplifier.com/NASDAQ/AMZN
+029,AMZN · Overview · 6M,https://app.stocksimplifier.com/NASDAQ/AMZN
+030,AMZN · Overview · YTD,https://app.stocksimplifier.com/NASDAQ/AMZN
+031,AMZN · Overview · 1Y,https://app.stocksimplifier.com/NASDAQ/AMZN
+032,AMZN · Overview · 3Y,https://app.stocksimplifier.com/NASDAQ/AMZN
+033,AMZN · Overview · 5Y,https://app.stocksimplifier.com/NASDAQ/AMZN
+034,AMZN · Overview · 10Y,https://app.stocksimplifier.com/NASDAQ/AMZN
+035,AMZN · Overview · MAX,https://app.stocksimplifier.com/NASDAQ/AMZN
+036,AMZN · Overview · Custom,https://app.stocksimplifier.com/NASDAQ/AMZN
+037,AMZN · Custom · Month to date,https://app.stocksimplifier.com/NASDAQ/AMZN
+038,AMZN · Custom applied,https://app.stocksimplifier.com/NASDAQ/AMZN
+039,AMZN · comparison toggled,https://app.stocksimplifier.com/NASDAQ/AMZN
+040,AMZN · chart · Price,https://app.stocksimplifier.com/NASDAQ/AMZN
+041,AMZN · chart · Drawdowns,https://app.stocksimplifier.com/NASDAQ/AMZN
+042,AMZN · chart · Total Return,https://app.stocksimplifier.com/NASDAQ/AMZN
+043,AMZN · chart · $10K Growth,https://app.stocksimplifier.com/NASDAQ/AMZN
+044,AMZN · chart · Percent Change,https://app.stocksimplifier.com/NASDAQ/AMZN
+045,AMZN · Technical Analysis,https://app.stocksimplifier.com/NASDAQ/AMZN?view=technical
+046,AMZN · Business,https://app.stocksimplifier.com/NASDAQ/AMZN/business
+047,AMZN · Phase,https://app.stocksimplifier.com/NASDAQ/AMZN/phase
+048,AMZN · Moat,https://app.stocksimplifier.com/NASDAQ/AMZN/moat
+049,AMZN · Growth,https://app.stocksimplifier.com/NASDAQ/AMZN/growth
+050,AMZN · Management,https://app.stocksimplifier.com/NASDAQ/AMZN/management
+051,AMZN · Risk,https://app.stocksimplifier.com/NASDAQ/AMZN/risk
+052,AMZN · Valuation,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+053,AMZN · Summary,https://app.stocksimplifier.com/NASDAQ/AMZN/summary
+054,AMZN · Financials,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+055,AMZN · Capital Return,https://app.stocksimplifier.com/NASDAQ/AMZN/capital-return
+056,AMZN · Earnings,https://app.stocksimplifier.com/NASDAQ/AMZN/earnings
+057,AMZN · Business,https://app.stocksimplifier.com/NASDAQ/AMZN/business
+058,AMZN · Business · Customer Profile,https://app.stocksimplifier.com/NASDAQ/AMZN/business
+059,AMZN · Business · Business Quality,https://app.stocksimplifier.com/NASDAQ/AMZN/business
+060,AMZN · Business · Deep Dive PRO,https://app.stocksimplifier.com/NASDAQ/AMZN/business?view=deep
+061,AMZN · Phase,https://app.stocksimplifier.com/NASDAQ/AMZN/phase
+062,AMZN · Phase · Growth Cycle,https://app.stocksimplifier.com/NASDAQ/AMZN/phase
+063,AMZN · Phase · Phase Analysis,https://app.stocksimplifier.com/NASDAQ/AMZN/phase
+064,AMZN · Phase · Deep Dive PRO,https://app.stocksimplifier.com/NASDAQ/AMZN/phase?view=deep
+065,AMZN · Moat,https://app.stocksimplifier.com/NASDAQ/AMZN/moat
+066,AMZN · Moat · Deep Dive PRO,https://app.stocksimplifier.com/NASDAQ/AMZN/moat?view=deep
+067,AMZN · Growth,https://app.stocksimplifier.com/NASDAQ/AMZN/growth
+068,AMZN · Growth · 7Y,https://app.stocksimplifier.com/NASDAQ/AMZN/growth
+069,AMZN · Growth · 10Y,https://app.stocksimplifier.com/NASDAQ/AMZN/growth
+070,AMZN · Growth · Deep Dive PRO,https://app.stocksimplifier.com/NASDAQ/AMZN/growth?view=deep
+071,AMZN · Management,https://app.stocksimplifier.com/NASDAQ/AMZN/management
+072,AMZN · Management · Execution,https://app.stocksimplifier.com/NASDAQ/AMZN/management
+073,AMZN · Management · Deep Dive PRO,https://app.stocksimplifier.com/NASDAQ/AMZN/management?view=deep
+074,AMZN · Risk,https://app.stocksimplifier.com/NASDAQ/AMZN/risk
+075,AMZN · Risk · Deep Dive PRO,https://app.stocksimplifier.com/NASDAQ/AMZN/risk?view=deep
+076,AMZN · Valuation,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+077,AMZN · Valuation · Deep Dive PRO,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=deep
+078,AMZN · Valuation · Total Addressable Market PRO,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=tam
+079,AMZN · Valuation · Reverse DCF PRO,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=dcf
+080,AMZN · Valuation · DCF PRO,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+081,AMZN · Financials,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+082,AMZN · Financials · Quarterly,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+083,AMZN · Financials · TTM,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+084,AMZN · Financials · Annual,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+085,AMZN · Financials · Millions,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+086,AMZN · Financials · Billions,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+087,AMZN · Financials · % Change,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+088,AMZN · Financials · 10Y,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+089,AMZN · Financials · Max,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+090,AMZN · Financials · Balance Sheet,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/balance-sheet
+091,AMZN · Financials · Cash Flow Statement,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/cash-flow
+092,AMZN · Financials · Ratios,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/ratios
+093,AMZN · Financials · Key Metrics,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/key-metrics
+094,AMZN · Financials · Income Statement,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+095,AMZN · Financials · ＋ Expand all,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+096,AMZN · Financials · － Collapse all,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+097,AMZN · Financials · Simplified,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+098,AMZN · Financials · Download ▾,https://app.stocksimplifier.com/NASDAQ/AMZN/financials/income-statement
+099,Discover,https://app.stocksimplifier.com/discover
+100,Discover · Country menu,https://app.stocksimplifier.com/discover
+101,Discover · Belgium,https://app.stocksimplifier.com/discover
+102,Discover · Belgium and Canada,https://app.stocksimplifier.com/discover
+103,Discover · filtered financials,https://app.stocksimplifier.com/discover
+104,Discover · Columns menu,https://app.stocksimplifier.com/discover
+105,Dividend Score,https://app.stocksimplifier.com/dividends
+106,Dividend Score · KO,https://app.stocksimplifier.com/dividends
+107,Dividend Score · KO result,https://app.stocksimplifier.com/dividends
+108,Phase,https://app.stocksimplifier.com/phase
+109,Phase · AI,https://app.stocksimplifier.com/phase
+110,Phase · Dividend,https://app.stocksimplifier.com/phase
+111,Phase · Energy,https://app.stocksimplifier.com/phase
+112,Phase · Cloud,https://app.stocksimplifier.com/phase
+113,Phase · Fintech,https://app.stocksimplifier.com/phase
+114,Phase · Defense,https://app.stocksimplifier.com/phase
+115,Phase · More,https://app.stocksimplifier.com/phase
+116,Phase · Popular,https://app.stocksimplifier.com/phase
+117,Phase · AMZN lookup,https://app.stocksimplifier.com/phase
+118,Phase · AMZN result,https://app.stocksimplifier.com/phase
+119,Simplify,https://app.stocksimplifier.com/simplify
+120,Simplify · Popular,https://app.stocksimplifier.com/simplify
+121,Simplify · AI,https://app.stocksimplifier.com/simplify
+122,Simplify · Cloud,https://app.stocksimplifier.com/simplify
+123,Simplify · Consumer,https://app.stocksimplifier.com/simplify
+124,Simplify · Cybersecurity,https://app.stocksimplifier.com/simplify
+125,Simplify · Defense,https://app.stocksimplifier.com/simplify
+126,Simplify · Dividend,https://app.stocksimplifier.com/simplify
+127,Simplify · Energy,https://app.stocksimplifier.com/simplify
+128,Simplify · Fintech,https://app.stocksimplifier.com/simplify
+129,Simplify · Healthcare,https://app.stocksimplifier.com/simplify
+130,Simplify · High Yield,https://app.stocksimplifier.com/simplify
+131,Simplify · IPOs,https://app.stocksimplifier.com/simplify
+132,Simplify · Semiconductors,https://app.stocksimplifier.com/simplify
+133,Simplify · Space,https://app.stocksimplifier.com/simplify
+134,Simplify · Superinvestors,https://app.stocksimplifier.com/simplify
+135,Simplify · Mega-Caps,https://app.stocksimplifier.com/simplify
+136,AMZN lookup,https://app.stocksimplifier.com/simplify
+137,AMZN · advanced chart,https://app.stocksimplifier.com/NASDAQ/AMZN
+138,AMZN · Advanced · 50-Day MA,https://app.stocksimplifier.com/NASDAQ/AMZN
+139,AMZN · Advanced · 200-Day MA,https://app.stocksimplifier.com/NASDAQ/AMZN
+140,AMZN · Advanced · 52-Wk High / Low,https://app.stocksimplifier.com/NASDAQ/AMZN
+141,AMZN · Advanced · Golden / Death Cross,https://app.stocksimplifier.com/NASDAQ/AMZN
+142,AMZN · Advanced · Volume,https://app.stocksimplifier.com/NASDAQ/AMZN
+143,AMZN · Advanced · Exit full screen,https://app.stocksimplifier.com/NASDAQ/AMZN
+144,AMZN · Overview · chart point hover,https://app.stocksimplifier.com/NASDAQ/AMZN
+145,Global · Help menu,https://app.stocksimplifier.com/NASDAQ/AMZN
+146,Global · Notifications,https://app.stocksimplifier.com/NASDAQ/AMZN
+147,Dividend Score,https://app.stocksimplifier.com/dividends
+148,Dividend Score · Aristocrats,https://app.stocksimplifier.com/dividends
+149,Dividend Score · Kings,https://app.stocksimplifier.com/dividends
+150,Dividend Score · Achievers,https://app.stocksimplifier.com/dividends
+151,Dividend Score · Growers,https://app.stocksimplifier.com/dividends
+152,Dividend Score · High Yield,https://app.stocksimplifier.com/dividends
+153,Dividend Score · REITs,https://app.stocksimplifier.com/dividends
+154,Dividend Score · Consumer Staples,https://app.stocksimplifier.com/dividends
+155,Dividend Score · Energy,https://app.stocksimplifier.com/dividends
+156,Dividend Score · Financial,https://app.stocksimplifier.com/dividends
+157,Dividend Score · Healthcare,https://app.stocksimplifier.com/dividends
+158,Dividend Score · Tech,https://app.stocksimplifier.com/dividends
+159,Dividend Score · Utilities,https://app.stocksimplifier.com/dividends
+160,Dividend Score · Popular,https://app.stocksimplifier.com/dividends
+161,KO lookup,https://app.stocksimplifier.com/dividends
+162,KO · scoring methodology,https://app.stocksimplifier.com/dividends
+163,Simplify,https://app.stocksimplifier.com/dividends
+164,AMZN · pointer moved off help,https://app.stocksimplifier.com/NASDAQ/AMZN
+165,AMZN · Valuation,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+166,AMZN · Multiples · P/S,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fwd
+167,AMZN · Multiples · P/GP,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+168,AMZN · Multiples · P/EBIT,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+169,AMZN · Multiples · P/EBT,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+170,AMZN · Multiples · P/E ★,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+171,AMZN · Multiples · P/OCF,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+172,AMZN · Multiples · P/FCF,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+173,AMZN · Multiples · P/B,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+174,AMZN · Multiples · YTD,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+175,AMZN · Multiples · 1Y,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+176,AMZN · Multiples · 3Y,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+177,AMZN · Multiples · 5Y,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+178,AMZN · Multiples · Custom,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation
+179,AMZN · DCF,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+180,AMZN · DCF · Terminal Value Method,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+181,AMZN · DCF · Earnings,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+182,AMZN · DCF · 3Y,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+183,AMZN · DCF · 5Y,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+184,AMZN · DCF · 7Y,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+185,AMZN · DCF · 10Y,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+186,AMZN · DCF · 15Y,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+187,AMZN · DCF · 20Y,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+188,AMZN · DCF · Split Growth,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+189,AMZN · DCF · On,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+190,AMZN · DCF · Off,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+191,AMZN · DCF · Free Cash Flow,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+192,AMZN · DCF · Exit Multiple Method,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+193,AMZN · DCF · Single rate,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+194,AMZN · DCF · ⟲ Reset,https://app.stocksimplifier.com/NASDAQ/AMZN/valuation?view=fdcf
+195,AMZN · Overview,https://app.stocksimplifier.com/NASDAQ/AMZN
+196,"AMZN · hover Gross Margin · Of every $1 of sales, how much is left after the direct cost of making the product or service.",https://app.stocksimplifier.com/NASDAQ/AMZN
+197,AMZN · help pointer leave,https://app.stocksimplifier.com/NASDAQ/AMZN
+
